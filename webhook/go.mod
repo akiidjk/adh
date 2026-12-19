@@ -1,6 +1,6 @@
 module github.com/akiidjk/adh
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/joho/godotenv v1.5.1
