@@ -54,6 +54,12 @@ dashboard-install:
 dashboard-build:
     bun run build
 
+# Build the dashboard as one executable: dashboard/.next/adh-dashboard
+[group('dashboard')]
+[working-directory('dashboard')]
+dashboard-compile:
+    bun run build:binary
+
 [group('dashboard')]
 [working-directory('dashboard')]
 dashboard-start:
